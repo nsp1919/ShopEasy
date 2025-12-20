@@ -88,16 +88,16 @@ fun TopAppBarWithCart(
             }
         },
         actions = {
-            BadgedBox(
-                badge = {
-                    if (cartItemCount > 0) {
-                        Badge {
-                            Text(text = cartItemCount.toString())
+            IconButton(onClick = onCartClick) {
+                BadgedBox(
+                    badge = {
+                        if (cartItemCount > 0) {
+                            Badge {
+                                Text(text = cartItemCount.toString())
+                            }
                         }
                     }
-                }
-            ) {
-                IconButton(onClick = onCartClick) {
+                ) {
                     Icon(
                         imageVector = Icons.Default.ShoppingCart,
                         contentDescription = "Cart"

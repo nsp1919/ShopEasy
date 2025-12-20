@@ -55,14 +55,14 @@ fun HomeScreen(
                             contentDescription = "Wishlist"
                         )
                     }
-                    BadgedBox(
-                        badge = {
-                            if (uiState.cartItemCount > 0) {
-                                Badge { Text(uiState.cartItemCount.toString()) }
+                    IconButton(onClick = onNavigateToCart) {
+                        BadgedBox(
+                            badge = {
+                                if (uiState.cartItemCount > 0) {
+                                    Badge { Text(uiState.cartItemCount.toString()) }
+                                }
                             }
-                        }
-                    ) {
-                        IconButton(onClick = onNavigateToCart) {
+                        ) {
                             Icon(
                                 imageVector = Icons.Default.ShoppingCart,
                                 contentDescription = "Cart"

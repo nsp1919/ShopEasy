@@ -22,7 +22,8 @@ import androidx.compose.ui.unit.dp
 fun ProfileScreen(
     onNavigateBack: () -> Unit,
     onNavigateToOrders: () -> Unit,
-    onNavigateToWishlist: () -> Unit
+    onNavigateToWishlist: () -> Unit,
+    onLogout: () -> Unit = {}
 ) {
     Scaffold(
         topBar = {
@@ -201,7 +202,7 @@ fun ProfileScreen(
             
             item {
                 OutlinedButton(
-                    onClick = { },
+                    onClick = onLogout,
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(56.dp),
